@@ -176,7 +176,7 @@ if prompt := st.chat_input("e.g. I'm a fresh grad targeting fintech product role
             stream = client.chat.completions.create(
                 model=MODEL,
                 messages=payload,
-                temperature=0.6,
+                temperature=0.7,
                 stream=True,
             )
             answer = st.write_stream(
